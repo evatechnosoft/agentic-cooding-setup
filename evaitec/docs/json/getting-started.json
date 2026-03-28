@@ -1,0 +1,19 @@
+{
+  "title": "Getting Started",
+  "language": "en",
+  "content": [
+    {
+      "section": "Overview",
+      "text": "This guide helps you set up your environment and start using the system efficiently."
+    },
+    {
+      "section": "Steps",
+      "steps": [
+        "Get Access: Follow the instructions to gain access to the repositories.",
+        "Clone Repositories: Clone the `agent-setup` repository.",
+        "Set Up Your Agent: Configure your AI coding agent.",
+        "Run Onboarding Wizard: Complete the setup process interactively."
+      ]
+    }
+  ]
+}

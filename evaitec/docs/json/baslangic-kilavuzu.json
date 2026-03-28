@@ -1,0 +1,19 @@
+{
+  "title": "Başlangıç Kılavuzu",
+  "language": "tr",
+  "content": [
+    {
+      "section": "Genel Bakış",
+      "text": "Bu kılavuz, ortamınızı kurmanıza ve sistemi verimli bir şekilde kullanmaya başlamanıza yardımcı olur."
+    },
+    {
+      "section": "Adımlar",
+      "steps": [
+        "Erişim Alın: Depolara erişim talimatlarını izleyin.",
+        "Depoları Klonlayın: `agent-setup` deposunu klonlayın.",
+        "Ajansınızı Kurun: Yapay zeka kodlama ajansınızı yapılandırın.",
+        "Onboarding Sihirbazını Çalıştırın: Kurulum sürecini tamamlayın."
+      ]
+    }
+  ]
+}
